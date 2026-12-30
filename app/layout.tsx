@@ -11,8 +11,8 @@ const metadataBase = new URL(deploymentHost ? `https://${deploymentHost}` : 'htt
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Pius Olasupo — Digital Marketer & Content Strategist',
-  description: 'Portfolio of Pius Olasupo, a digital marketer and content strategist focused on purposeful content, campaigns and business value.',
+  title: 'Pius Olasupo — Marketing Engineer',
+  description: 'Portfolio of Pius Olasupo, a Marketing Engineer connecting marketing strategy, analytics and technology to solve business problems.',
   generator: 'v0.app',
   icons: {
     icon: [

@@ -38,11 +38,19 @@ export function Portfolio({ cvAvailable }: { cvAvailable: boolean }) {
 
       <main id="top">
         <section className="hero section-pad">
-          <div className="eyebrow"><span className="eyebrow-line" /> Digital marketer / Content strategist</div>
-          <h1>I turn ideas and<br /><em>business problems</em><br />into strategic<br /><span className="accent-text">digital content.</span></h1>
+          <div className="eyebrow"><span className="eyebrow-line" /> Marketing Engineer / Digital Marketing</div>
+          <h1>Connecting marketing,<br /><em>data and technology</em><br />to solve business problems.</h1>
           <div className="hero-bottom">
-            <p className="hero-intro">I&apos;m Pius Olasupo, a digital marketer and content strategist focused on creating purposeful content, developing campaigns and communicating business value.</p>
-            <div className="hero-links"><ArrowLink href="#work">Explore my work</ArrowLink><ArrowLink href="#contact">Contact me</ArrowLink><CVLink className="arrow-link cv-download-link" available={cvAvailable} />{!cvAvailable && <p className="cv-availability-note">The CV download will be available after the final PDF is uploaded to public/cv.pdf.</p>}</div>
+            <div className="hero-intro-block">
+              <p className="hero-intro">I&apos;m Pius Olasupo, a Marketing Engineer working at the intersection of marketing strategy, analytics and technology. I focus on making marketing more measurable, improving how businesses understand performance, and building systems that support more efficient growth.</p>
+              <ul className="hero-capabilities" aria-label="Capabilities">
+                <li>Marketing Analytics</li>
+                <li>Tracking &amp; Measurement</li>
+                <li>Marketing Automation</li>
+                <li>Growth &amp; Optimisation</li>
+              </ul>
+            </div>
+            <div className="hero-links"><ArrowLink href="#work">Explore My Work</ArrowLink><ArrowLink href="#contact">Let&apos;s Talk</ArrowLink><CVLink className="arrow-link cv-download-link" available={cvAvailable} />{!cvAvailable && <p className="cv-availability-note">The CV download will be available after the final PDF is uploaded to public/cv.pdf.</p>}</div>
           </div>
           <div className="scroll-cue"><span>Scroll to explore</span><span className="scroll-line" /></div>
         </section>
