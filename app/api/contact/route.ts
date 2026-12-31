@@ -37,9 +37,9 @@ export async function POST(request: Request) {
   }
 
   const apiKey = process.env.RESEND_API_KEY
-  const to = process.env.CONTACT_EMAIL
+  const to = 'Olasupopius17@gmail.com'
   const from = process.env.RESEND_FROM_EMAIL
-  if (!apiKey || !to || !from) {
+  if (!apiKey || !from) {
     return NextResponse.json(
       { error: 'Email delivery is not configured yet. Please try again later or contact the site owner directly.' },
       { status: 503 },
